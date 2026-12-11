@@ -1,0 +1,37 @@
+# BVM DEV
+
+> BVM DEV (legal name: BVM Dev Pvt Ltd) is a software development company founded in 2024, headquartered in Vavuniya, Northern Province, Sri Lanka, with a branch in Medawachchiya.
+
+## About
+
+BVM DEV builds modern, scalable, and high-performance digital solutions for businesses across Sri Lanka and internationally. The company specializes in AI-first software engineering, delivering websites, web applications, mobile apps, custom software, and UI/UX design.
+
+- Website: https://www.bvmdev.com
+- Email: info@bvmdev.com
+- Phone: +94 72 462 4285
+- Location: No. 438, Safamarwa Karambe, Palavi, Vavuniya, Northern Province, Sri Lanka
+- Branch: No. 21, Bogaha House, Katuwela, Medawachchiya, Sri Lanka
+
+## Services
+
+- **Business Websites** — Professional, modern, high-performance websites built with React and Next.js
+- **Web Applications** — Scalable, secure web systems built with Angular, React, Node.js, and Python
+- **Mobile App Development** — Cross-platform iOS and Android apps built with Flutter
+- **Custom Software Solutions** — Tailor-made software using Python, TypeScript, and modern frameworks
+- **UI/UX Design** — Intuitive, user-friendly interface design for web and mobile
+- **AI & LLM Integration** — Advanced AI and large language model integrations and intelligent automation
+
+## Technology Stack
+
+React, Next.js, Angular, Python, TypeScript, Flutter, Node.js, AI/LLM integrations
+
+## Social Profiles
+
+- LinkedIn: https://www.linkedin.com/in/bvm-ᴅᴇᴠ-649692406
+- Facebook: https://www.facebook.com/profile.php?id=61588870863030
+- Instagram: https://www.instagram.com/bvmdev
+
+## Legal Pages
+
+- Terms of Service: https://www.bvmdev.com/terms.html
+- Privacy Policy: https://www.bvmdev.com/privacy.html
