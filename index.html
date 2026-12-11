@@ -35,8 +35,14 @@
     <link rel="icon" type="image/png" href="assets/logo.png">
     <link rel="apple-touch-icon" href="assets/logo.png">
     <meta name="theme-color" content="#5c26ff">
+    
+    <!-- Performance optimizations -->
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="dns-prefetch" href="https://upload.wikimedia.org">
+    
     <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@0.410.0/dist/umd/lucide.min.js"></script>
+    <script src="https://unpkg.com/lucide@0.410.0/dist/umd/lucide.min.js" defer></script>
 
     <!-- Structured Data: WebSite -->
     <script type="application/ld+json">
@@ -340,19 +346,19 @@
         <!-- Brands Section -->
         <section class="brands-section">
             <div class="container brands-container">
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" alt="Node.js"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="TypeScript"></div>
-                <div class="brand-item"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" alt="Next.js"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" alt="Node.js" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="TypeScript" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" alt="Next.js" loading="lazy" width="40" height="40"></div>
                 <!-- Duplicated for Infinite Scroll -->
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" alt="Node.js"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="TypeScript"></div>
-                <div class="brand-item"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter"></div>
-                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" alt="Next.js"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" alt="Node.js" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="TypeScript" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" loading="lazy" width="40" height="40"></div>
+                <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" alt="Next.js" loading="lazy" width="40" height="40"></div>
             </div>
         </section>
 
@@ -427,6 +433,7 @@
                 <div class="about-image reveal reveal-left" style="position: relative;">
                     <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
                         alt="BVM DEV team working together - Software development company in Vavuniya, Sri Lanka"
+                        loading="lazy" width="800" height="534"
                         style="width: 100%; border-radius: var(--border-radius); border-bottom-right-radius: 100px;">
                 </div>
                 <div class="about-text reveal reveal-right">
@@ -478,7 +485,7 @@
                 </div>
                 <div class="projects-grid">
                     <div class="synvo-card reveal" style="padding: 0; overflow: hidden;">
-                        <img src="assets/project-tailor.svg" alt="Tailor Management System dashboard" style="width: 100%; height: 250px; object-fit: cover;">
+                        <img src="assets/project-tailor.svg" alt="Tailor Management System dashboard" loading="lazy" width="800" height="250" style="width: 100%; height: 250px; object-fit: cover;">
                         <div style="padding: 2rem;">
                             <span
                                 style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Business Software</span>
@@ -489,7 +496,7 @@
                         </div>
                     </div>
                     <div class="synvo-card reveal" style="padding: 0; overflow: hidden;">
-                        <img src="assets/project-obd.svg" alt="OBD DTC changer app screen" style="width: 100%; height: 250px; object-fit: cover;">
+                        <img src="assets/project-obd.svg" alt="OBD DTC changer app screen" loading="lazy" width="800" height="250" style="width: 100%; height: 250px; object-fit: cover;">
                         <div style="padding: 2rem;">
                             <span
                                 style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Automotive Tool</span>
@@ -500,7 +507,7 @@
                         </div>
                     </div>                    <div class="synvo-card reveal" style="padding: 0; overflow: hidden;">
                         <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
-                            alt="Project 1" style="width: 100%; height: 250px; object-fit: cover;">
+                            alt="E-Commerce Platform built by BVM DEV" loading="lazy" width="800" height="250" style="width: 100%; height: 250px; object-fit: cover;">
                         <div style="padding: 2rem;">
                             <span
                                 style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Development</span>
@@ -512,7 +519,7 @@
                     </div>
                     <div class="synvo-card reveal" style="padding: 0; overflow: hidden; transition-delay: 0.1s;">
                         <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
-                            alt="Project 2" style="width: 100%; height: 250px; object-fit: cover;">
+                            alt="FinTech Dashboard UI/UX design by BVM DEV" loading="lazy" width="800" height="250" style="width: 100%; height: 250px; object-fit: cover;">
                         <div style="padding: 2rem;">
                             <span
                                 style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">UI/UX
@@ -525,7 +532,7 @@
                     </div>
                     <div class="synvo-card reveal" style="padding: 0; overflow: hidden; transition-delay: 0.2s;">
                         <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80"
-                            alt="Project 3" style="width: 100%; height: 250px; object-fit: cover;">
+                            alt="Identity Management cloud solution by BVM DEV" loading="lazy" width="800" height="250" style="width: 100%; height: 250px; object-fit: cover;">
                         <div style="padding: 2rem;">
                             <span
                                 style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Cloud
@@ -605,7 +612,7 @@
                     <p style="margin: 1.5rem 0 3rem;">We answer some of the most common questions our clients ask about
                         our services and process.</p>
                     <img src="https://images.unsplash.com/photo-1549923746-c502d488b3ea?auto=format&fit=crop&w=800&q=80"
-                        alt="FAQ" style="width: 100%; border-radius: var(--border-radius);">
+                        alt="FAQ - BVM DEV Software Company Vavuniya" loading="lazy" width="800" height="534" style="width: 100%; border-radius: var(--border-radius);">
                 </div>
                 <div class="reveal reveal-right">
                     <div class="faq-item reveal faq-active">
