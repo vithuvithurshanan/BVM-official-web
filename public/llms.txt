@@ -27,6 +27,7 @@ React, Next.js, Angular, Python, TypeScript, Flutter, Node.js, AI/LLM integratio
 
 ## Social Profiles
 
+- Google Business Profile: https://maps.app.goo.gl/bKgJdL69Lv1knjs27
 - LinkedIn: https://www.linkedin.com/in/bvm-ᴅᴇᴠ-649692406
 - Facebook: https://www.facebook.com/profile.php?id=61588870863030
 - Instagram: https://www.instagram.com/bvmdev
