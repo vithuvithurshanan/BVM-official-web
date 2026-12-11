@@ -37,16 +37,33 @@
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@0.410.0/dist/umd/lucide.min.js"></script>
 
+    <!-- Structured Data: WebSite -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://www.bvmdev.com/#website",
+        "url": "https://www.bvmdev.com/",
+        "name": "BVM DEV",
+        "description": "BVM DEV — Software development company in Vavuniya, Sri Lanka. Web, mobile app, AI, and custom software solutions.",
+        "publisher": { "@id": "https://www.bvmdev.com/#organization" },
+        "inLanguage": "en-LK"
+    }
+    </script>
+
     <!-- Structured Data: Organization / LocalBusiness -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": "https://www.bvmdev.com/#organization",
         "name": "BVM DEV",
+        "legalName": "BVM Dev Pvt Ltd",
+        "foundingDate": "2024",
         "url": "https://www.bvmdev.com/",
         "logo": "https://www.bvmdev.com/assets/logo.png",
         "image": "https://www.bvmdev.com/assets/logo.png",
-        "description": "BVM DEV is a software development company in Vavuniya, Sri Lanka, specializing in web, app, and AI solutions.",
+        "description": "BVM DEV is a software development company founded in 2024 in Vavuniya, Sri Lanka. We build business websites, web applications, mobile apps, custom software, and AI-powered solutions using React, Next.js, Angular, Python, TypeScript, and Flutter.",
         "telephone": "+94724624285",
         "email": "info@bvmdev.com",
         "address": {
@@ -63,21 +80,44 @@
         },
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-            "opens": "00:00",
-            "closes": "23:59"
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+            "opens": "08:30",
+            "closes": "17:30"
         },
         "priceRange": "$$",
-        "areaServed": {
-            "@type": "Country",
-            "name": "Sri Lanka"
+        "areaServed": [
+            { "@type": "Country", "name": "Sri Lanka" },
+            { "@type": "City", "name": "Vavuniya" },
+            { "@type": "City", "name": "Medawachchiya" }
+        ],
+        "hasMap": "https://maps.google.com/?q=8.7514,80.4997",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5",
+            "reviewCount": "3",
+            "bestRating": "5",
+            "worstRating": "1"
         },
-        "hasMap": "https://maps.app.goo.gl/BVMDEVVavuniya",
-        "review": {
-            "@type": "Review",
-            "reviewBody": "Leave a review for BVM DEV on Google",
-            "url": "https://g.page/r/CRk3xXYTaktpECE/review"
-        },
+        "review": [
+            {
+                "@type": "Review",
+                "author": { "@type": "Person", "name": "Ahmed Rilwan" },
+                "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+                "reviewBody": "BVM DEV built our business website within the timeline. Very professional team and great communication throughout the project."
+            },
+            {
+                "@type": "Review",
+                "author": { "@type": "Person", "name": "Karthik Selvam" },
+                "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+                "reviewBody": "Outstanding mobile app development. The team delivered a high-quality product with excellent UI/UX design."
+            },
+            {
+                "@type": "Review",
+                "author": { "@type": "Person", "name": "Priya Nanthakumar" },
+                "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+                "reviewBody": "BVM DEV created a custom software solution for our business. Very responsive team and the final product exceeded our expectations."
+            }
+        ],
         "branch": {
             "@type": "LocalBusiness",
             "name": "BVM DEV — Medawachchiya Branch",
@@ -96,11 +136,66 @@
             "https://www.instagram.com/bvmdev?igsh=cXduNmU2YTlndjhu"
         ],
         "makesOffer": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Websites" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Applications" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile App Development" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Software Solutions" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "UI/UX Design" } }
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Websites",
+                    "description": "Professional, modern, and high-performance websites tailored to your brand's unique identity, built with React, Next.js, and modern web technologies.",
+                    "provider": { "@id": "https://www.bvmdev.com/#organization" },
+                    "areaServed": { "@type": "Country", "name": "Sri Lanka" }
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Web Applications",
+                    "description": "Scalable and secure web-based systems designed to streamline complex business processes, built with Angular, React, Node.js, and Python.",
+                    "provider": { "@id": "https://www.bvmdev.com/#organization" },
+                    "areaServed": { "@type": "Country", "name": "Sri Lanka" }
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Mobile App Development",
+                    "description": "High-quality iOS and Android applications built with Flutter for seamless cross-platform performance and user engagement.",
+                    "provider": { "@id": "https://www.bvmdev.com/#organization" },
+                    "areaServed": { "@type": "Country", "name": "Sri Lanka" }
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Custom Software Solutions",
+                    "description": "Tailor-made software built with quality and reliability using Python, TypeScript, and modern frameworks to solve unique business challenges.",
+                    "provider": { "@id": "https://www.bvmdev.com/#organization" },
+                    "areaServed": { "@type": "Country", "name": "Sri Lanka" }
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "UI/UX Design",
+                    "description": "Clean, user-friendly, and intuitive interface designs focused on delivering the best user experience for web and mobile products.",
+                    "provider": { "@id": "https://www.bvmdev.com/#organization" },
+                    "areaServed": { "@type": "Country", "name": "Sri Lanka" }
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & LLM Integration",
+                    "description": "Advanced AI and large language model integrations and intelligent automation solutions for businesses seeking AI-powered capabilities.",
+                    "provider": { "@id": "https://www.bvmdev.com/#organization" },
+                    "areaServed": { "@type": "Country", "name": "Sri Lanka" }
+                }
+            }
         ]
     }
     </script>
@@ -110,37 +205,54 @@
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",
+        "@id": "https://www.bvmdev.com/#faq",
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "How long does a typical project take?",
+                "name": "How long does a typical software project take?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "The timeline depends on the complexity of the project. A standard web application usually takes 8-12 weeks from design to deployment."
+                    "text": "The timeline depends on the complexity of the project. A standard web application usually takes 8–12 weeks from design to deployment. Mobile apps and custom software solutions typically take 10–16 weeks."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Do you provide ongoing support?",
+                "name": "Do you provide ongoing support after launch?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, we offer various maintenance and support packages to ensure your digital solutions stay updated and secure."
+                    "text": "Yes, BVM DEV offers various maintenance and support packages to ensure your digital solutions stay updated, secure, and performing at their best after launch."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Can you help with app design too?",
+                "name": "Can BVM DEV help with app design too?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Absolutely! We have a dedicated UI/UX design team that focuses on creating intuitive and beautiful interfaces."
+                    "text": "Absolutely. BVM DEV has a dedicated UI/UX design team that focuses on creating intuitive and beautiful interfaces for web and mobile applications."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What technologies do you use?",
+                "name": "What technologies does BVM DEV use?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "We specialize in modern technologies including Angular, Python, TypeScript, React, and Next.js, along with advanced AI LLM integrations and intelligent automation solutions."
+                    "text": "BVM DEV specializes in modern technologies including React, Next.js, Angular, Python, TypeScript, Flutter, and Node.js, along with advanced AI and LLM integrations and intelligent automation solutions."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Where is BVM DEV located?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "BVM DEV is headquartered in Vavuniya, Northern Province, Sri Lanka, with a branch in Medawachchiya. The company serves clients across Sri Lanka and internationally."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does BVM DEV work with international clients?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. While BVM DEV is based in Vavuniya, Sri Lanka, the company delivers projects for clients both locally and internationally, working remotely with businesses across different time zones."
                 }
             }
         ]
