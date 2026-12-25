@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-LK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PolinRider: Malware Hidden in Config Files | BVM DEV</title>
+    <meta name="description" content="PolinRider hides malware in project config files such as vite.config.js. How to check your website's code and what to do if you find it.">
+    <link rel="canonical" href="https://www.bvmdev.com/blog-supply-chain-attack-2026.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.bvmdev.com/blog-supply-chain-attack-2026.html">
+    <meta property="og:title" content="PolinRider: Malware Hidden in Config Files | BVM DEV">
+    <meta property="og:description" content="PolinRider hides malware in project config files such as vite.config.js. How to check your website&#x27;s code and what to do if you find it.">
+    <meta property="og:image" content="https://www.bvmdev.com/assets/logo.png">
+    <meta property="og:site_name" content="BVM DEV">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="/assets/logo-_UghpP29.png">
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Hidden Code in Config Files: The PolinRider Attack", "datePublished": "2026-12-25", "author": {"@type": "Organization", "@id": "https://www.bvmdev.com/#organization", "name": "BVM DEV", "url": "https://www.bvmdev.com/", "logo": "https://www.bvmdev.com/assets/logo.png"}, "mainEntityOfPage": "https://www.bvmdev.com/blog-supply-chain-attack-2026.html", "description": "PolinRider hides malware in project config files such as vite.config.js. How to check your website's code and what to do if you find it.", "image": "https://www.bvmdev.com/assets/logo.png", "publisher": {"@type": "Organization", "@id": "https://www.bvmdev.com/#organization", "name": "BVM DEV", "url": "https://www.bvmdev.com/", "logo": "https://www.bvmdev.com/assets/logo.png"}, "inLanguage": "en-LK"}
+    </script>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.bvmdev.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.bvmdev.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Hidden Code in Config Files: The PolinRider Attack", "item": "https://www.bvmdev.com/blog-supply-chain-attack-2026.html"}]}
+    </script>
+  <link rel="stylesheet" crossorigin href="/assets/style-Cczp4d2r.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="container nav">
+            <div class="logo">
+                <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+                    <img src="/assets/logo-white-D9SrnRVT.png" alt="BVM ᴅᴇᴠ Logo" class="header-logo">
+                    <span style="color:white;font-weight:700;font-size:1.2rem;letter-spacing:1px;">BVM ᴅᴇᴠ</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="index.html#contact">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding-top:100px;background:#fff;min-height:100vh;">
+        <article class="container" style="max-width:760px;padding:60px 20px;line-height:1.8;color:var(--text-body);">
+            <span style="color:var(--primary);font-weight:600;">Dec 25, 2026 • Security</span>
+            <h1 style="color:var(--text-heading);margin:1rem 0;">Hidden Code in Config Files: What Website Owners Should Know About PolinRider</h1>
+            <p>Security researchers have been tracking a campaign called PolinRider, which they link to North Korean actors. It plants disguised JavaScript inside ordinary developer projects. In July 2026, Socket reported 162 malicious release artifacts across 108 packages and extensions.</p>
+
+            <h2 style="color:var(--text-heading);margin-top:2rem;">How it hides</h2>
+            <ul style="padding-left:1.4rem;">
+                <li>Code added to the end of a config file, pushed far to the right with spaces so you do not see it.</li>
+                <li>JavaScript disguised as a font file.</li>
+                <li>VS Code tasks that run automatically when a folder is opened.</li>
+                <li>Rewritten Git history, so the change looks like an old, normal commit.</li>
+            </ul>
+
+            <h2 style="color:var(--text-heading);margin-top:2rem;">What to check</h2>
+            <ul style="padding-left:1.4rem;">
+                <li>The last lines of <code>vite.config.js</code>, <code>eslint.config.js</code> and other config files, with word wrap on.</li>
+                <li><code>.vscode/tasks.json</code> for tasks set to run on folder open.</li>
+                <li>Your GitHub activity log for force pushes you did not make.</li>
+            </ul>
+
+            <h2 style="color:var(--text-heading);margin-top:2rem;">If you find something</h2>
+            <ul style="padding-left:1.4rem;">
+                <li>Do not run or build the project.</li>
+                <li>Pause automatic deployment and block force pushes.</li>
+                <li>Clean the machine and the repositories.</li>
+                <li>From a clean device, change passwords, tokens and SSH keys.</li>
+            </ul>
+            <p>Need help reviewing your website's code? <a href="index.html#contact" style="color:var(--primary);">Contact BVM DEV</a>.</p>
+
+            <p style="margin-top:2rem;font-size:0.9rem;">Sources: <a href="https://socket.dev/blog/polinrider-north-korea-linked-supply-chain-campaign-expands" rel="noopener" target="_blank">Socket, 1 Jul 2026</a> and <a href="https://opensourcemalware.com/blog/developer-guide-getting-over-polinrider" rel="noopener" target="_blank">OpenSourceMalware, 13 Aug 2026</a>.</p>
+            <nav class="related-posts" aria-label="Related posts" style="margin-top:2.5rem;">
+                <h2 style="color:var(--text-heading);font-size:1.4rem;">Related posts</h2>
+                <ul style="padding-left:1.4rem;">
+                    <li><a href="blog-ai-agents-2027.html" style="color:var(--primary);">AI Agents That Use Your Computer: What Small Businesses Should Know</a></li>
+                    <li><a href="blog-custom-software-signs.html" style="color:var(--primary);">5 Signs Your Business Needs a Custom Software Solution</a></li>
+                    <li><a href="blog-vavuniya-business-websites.html" style="color:var(--primary);">Why Vavuniya Businesses Need Professional Websites in 2025</a></li>
+                </ul>
+            </nav>
+            <p><a href="blog.html" style="color:var(--primary);font-weight:600;">← Back to Blog</a></p>
+        </article>
+    </main>
+</body>
+</html>
