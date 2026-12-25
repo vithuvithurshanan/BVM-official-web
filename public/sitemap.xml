@@ -2,11 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://www.bvmdev.com/</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://www.bvmdev.com/blog.html</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -19,5 +21,49 @@
         <loc>https://www.bvmdev.com/privacy.html</loc>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-lankaqr-sme-lending.html</loc>
+        <lastmod>2026-12-25</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-supply-chain-attack-2026.html</loc>
+        <lastmod>2026-12-25</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-ai-agents-2027.html</loc>
+        <lastmod>2026-12-25</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-vavuniya-business-websites.html</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-flutter-cross-platform.html</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-custom-software-signs.html</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-ai-small-business.html</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-ui-ux-design-trends.html</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-local-seo-google-maps.html</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.bvmdev.com/blog-seo-aeo-geo-guide.html</loc>
+        <lastmod>2026-12-25</lastmod>
+        <priority>0.7</priority>
     </url>
 </urlset>

@@ -32,6 +32,19 @@ React, Next.js, Angular, Python, TypeScript, Flutter, Node.js, AI/LLM integratio
 - Facebook: https://www.facebook.com/profile.php?id=61588870863030
 - Instagram: https://www.instagram.com/bvmdev
 
+## Articles
+
+- [AI Agents That Use Your Computer: What Small Businesses Should Know](https://www.bvmdev.com/blog-ai-agents-2027.html)
+- [How AI Can Transform Small Businesses in Northern Sri Lanka](https://www.bvmdev.com/blog-ai-small-business.html)
+- [5 Signs Your Business Needs a Custom Software Solution](https://www.bvmdev.com/blog-custom-software-signs.html)
+- [How Flutter Helps Sri Lankan Startups Build Cross-Platform Apps Faster](https://www.bvmdev.com/blog-flutter-cross-platform.html)
+- [LankaQR Data Could Help Small Businesses Get Loans](https://www.bvmdev.com/blog-lankaqr-sme-lending.html)
+- [Local SEO Guide: How Vavuniya Businesses Can Rank on Google Maps](https://www.bvmdev.com/blog-local-seo-google-maps.html)
+- [SEO, AEO, GEO, LLMO: AI Search Terms Explained](https://www.bvmdev.com/blog-seo-aeo-geo-guide.html)
+- [Hidden Code in Config Files: What Website Owners Should Know About PolinRider](https://www.bvmdev.com/blog-supply-chain-attack-2026.html)
+- [Top UI/UX Design Trends for Sri Lankan Websites in 2025](https://www.bvmdev.com/blog-ui-ux-design-trends.html)
+- [Why Vavuniya Businesses Need Professional Websites in 2025](https://www.bvmdev.com/blog-vavuniya-business-websites.html)
+
 ## Legal Pages
 
 - Terms of Service: https://www.bvmdev.com/terms.html
